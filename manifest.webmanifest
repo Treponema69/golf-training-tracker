@@ -1,0 +1,1 @@
+{"name": "Golf Training Tracker", "short_name": "Golf Tracker", "start_url": "./index.html", "display": "standalone", "background_color": "#0c1715", "theme_color": "#0c1715", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]}
